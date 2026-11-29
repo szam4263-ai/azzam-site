@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عزام شعبان | Cyber Security</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#07111f;
+color:white;
+text-align:center;
+}
+header{
+padding:65px 15px;
+background:linear-gradient(135deg,#061b30,#064e55);
+}
+h1{color:#35e0bd;font-size:32px}
+p{line-height:1.9;color:#d2e4e8}
+.card{
+background:#102337;
+margin:25px auto;
+padding:25px;
+border-radius:18px;
+max-width:420px;
+width:90%;
+}
+input{
+width:100%;
+padding:14px;
+margin:8px 0;
+border:1px solid #31546a;
+border-radius:9px;
+background:#071827;
+color:white;
+}
+button{
+width:100%;
+padding:14px;
+background:#10b99b;
+border:0;
+border-radius:9px;
+font-size:17px;
+font-weight:bold;
+}
+small{color:#a9c4d0}
+</style>
+</head>
+<body>
+<header>
+<h1>مرحباً، أنا عزام شعبان</h1>
+<p>طالب أمن سيبراني | Cyber Security Student</p>
+<p>أهلاً بك في موقعي الشخصي 🌐</p>
+</header>
+
+<div class="card">
+<h2>من أنا؟</h2>
+<p>مهتم بعالم التقنية والأمن السيبراني
+وتطوير المهارات الرقمية.</p>
+</div>
+
+<div class="card">
+<h2>تسجيل الزوار</h2>
+<p>يسعدني التعرف عليك، التسجيل اختياري.</p>
+<form id="visitorForm">
+<input placeholder="الاسم الكامل" required>
+<input type="number" placeholder="العمر" min="1" max="120" required>
+<input type="email" placeholder="البريد الإلكتروني" required>
+<input type="tel" placeholder="رقم الجوال">
+<label style="display:block;margin:15px">
+<input type="checkbox" required style="width:auto">
+أوافق على إرسال بياناتي لصاحب الموقع.
+</label>
+<button type="submit">إرسال التسجيل</button>
+</form>
+<p id="message"></p>
+<small>نموذج تجريبي: لا تُرسل البيانات ولا تُحفظ حالياً.</small>
+</div>
+
+<footer>
+<p>© 2026 AZZAM SHAABAN</p>
+<p>Cyber Security</p>
+</footer>
+
+<script>
+document.getElementById("visitorForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("message").textContent=
+"تم اختبار النموذج بنجاح. لم يتم إرسال بياناتك.";
+});
+</script>
+</body>
+</html>
+
