@@ -1,97 +1,101 @@
-
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang='ar' dir='rtl'>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>عزام شعبان | Cyber Security</title>
-<style>
-*{box-sizing:border-box}
-body{
-margin:0;
-font-family:Arial,sans-serif;
-background:#07111f;
-color:white;
-text-align:center;
-}
-header{
-padding:65px 15px;
-background:linear-gradient(135deg,#061b30,#064e55);
-}
-h1{color:#35e0bd;font-size:32px}
-p{line-height:1.9;color:#d2e4e8}
-.card{
-background:#102337;
-margin:25px auto;
-padding:25px;
-border-radius:18px;
-max-width:420px;
-width:90%;
-}
-input{
-width:100%;
-padding:14px;
-margin:8px 0;
-border:1px solid #31546a;
-border-radius:9px;
-background:#071827;
-color:white;
-}
-button{
-width:100%;
-padding:14px;
-background:#10b99b;
-border:0;
-border-radius:9px;
-font-size:17px;
-font-weight:bold;
-}
-small{color:#a9c4d0}
-</style>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>عزام شعبان | الموقع الشخصي</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+        body { background-color: #0b131e; color: #e2e8f0; line-height: 1.6; }
+        header {
+            background: linear-gradient(180deg, #063b36 0%, #0b131e 100%);
+            text-align: center;
+            padding: 60px 20px 40px;
+        }
+        header h1 { color: #2dd4bf; font-size: 2rem; margin-bottom: 10px; }
+        header p { color: #cbd5e1; font-size: 1.05rem; margin-bottom: 8px; }
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+        .btn-social {
+            padding: 10px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.95rem;
+            transition: transform 0.2s, opacity 0.2s;
+        }
+        .btn-social:hover { transform: translateY(-2px); opacity: 0.9; }
+        .whatsapp { background-color: #25D366; color: #051b11; }
+        .instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: #fff; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .card {
+            background-color: #111c2d;
+            border-radius: 14px;
+            padding: 30px 20px;
+            margin-bottom: 25px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        .card h2 { color: #f8fafc; margin-bottom: 15px; font-size: 1.5rem; }
+        .card p { color: #94a3b8; }
+        form { display: flex; flex-direction: column; gap: 15px; text-align: right; margin-top: 15px; }
+        input, textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border-radius: 8px;
+            border: 1px solid #1e293b;
+            background-color: #0b131e;
+            color: #fff;
+            font-size: 1rem;
+        }
+        input:focus, textarea:focus { outline: none; border-color: #2dd4bf; }
+        button[type='submit'] {
+            background-color: #2dd4bf;
+            color: #062825;
+            border: none;
+            padding: 14px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        button[type='submit']:hover { background-color: #14b8a6; }
+    </style>
 </head>
 <body>
-<header>
-<h1>مرحباً، أنا عزام شعبان</h1>
-<p>طالب أمن سيبراني | Cyber Security Student</p>
-<p>أهلاً بك في موقعي الشخصي 🌐</p>
-</header>
-
-<div class="card">
-<h2>من أنا؟</h2>
-<p>مهتم بعالم التقنية والأمن السيبراني
-وتطوير المهارات الرقمية.</p>
-</div>
-
-<div class="card">
-<h2>تسجيل الزوار</h2>
-<p>يسعدني التعرف عليك، التسجيل اختياري.</p>
-<form id="visitorForm">
-<input placeholder="الاسم الكامل" required>
-<input type="number" placeholder="العمر" min="1" max="120" required>
-<input type="email" placeholder="البريد الإلكتروني" required>
-<input type="tel" placeholder="رقم الجوال">
-<label style="display:block;margin:15px">
-<input type="checkbox" required style="width:auto">
-أوافق على إرسال بياناتي لصاحب الموقع.
-</label>
-<button type="submit">إرسال التسجيل</button>
-</form>
-<p id="message"></p>
-<small>نموذج تجريبي: لا تُرسل البيانات ولا تُحفظ حالياً.</small>
-</div>
-
-<footer>
-<p>© 2026 AZZAM SHAABAN</p>
-<p>Cyber Security</p>
-</footer>
-
-<script>
-document.getElementById("visitorForm").addEventListener("submit",function(e){
-e.preventDefault();
-document.getElementById("message").textContent=
-"تم اختبار النموذج بنجاح. لم يتم إرسال بياناتك.";
-});
-</script>
+    <header>
+        <h1>مرحباً، أنا عزام شعبان</h1>
+        <p>طالب أمن سيبراني | Cyber Security Student</p>
+        <p>أهلاً بك في موقعي الشخصي 🌐</p>
+        <div class='social-links'>
+            <a href='https://wa.me/qr/XZDJYRLSXZV3K1' target='_blank' class='btn-social whatsapp'>تواصل واتساب</a>
+            <a href='https://www.instagram.com/v.xa7o?cnvx=MWVldWV0b2NkbjJ1eQ==' target='_blank' class='btn-social instagram'>حسابي إنستغرام</a>
+        </div>
+    </header>
+    <div class='container'>
+        <div class='card'>
+            <h2>من أنا؟</h2>
+            <p>مهتم بعالم التقنية والأمن السيبراني وتطوير المهارات الرقمية.</p>
+        </div>
+        <div class='card'>
+            <h2>تسجيل الزوار</h2>
+            <p>اترك اسمك ورسالتك لتصلني مباشرة</p>
+            <form action='https://formsubmit.co/szam4263@gmail.com' method='POST'>
+                <input type='text' name='الاسم' placeholder='اكتب اسمك هنا' required>
+                <input type='text' name='التواصل' placeholder='رقمك أو حسابك (اختياري)'>
+                <textarea name='الرسالة' rows='3' placeholder='اكتب رسالتك أو ملاحظتك...' required></textarea>
+                <input type='hidden' name='_subject' value='زائر جديد في موقعك الشخصي!'>
+                <input type='hidden' name='_captcha' value='false'>
+                <input type='hidden' name='_template' value='table'>
+                <button type='submit'>إرسال البيانات</button>
+            </form>
+        </div>
+    </div>
 </body>
 </html>
-
